@@ -5,8 +5,8 @@ animals and the Meat subcategory, finishing with a 2030 forecast and target. See
 ## Trade overview
 <img width="1917" height="1152" alt="image" src="https://github.com/user-attachments/assets/20a80fde-9ad4-435c-a706-13b3d74cf0ea" />
 
-**Interactive versions:** 
-[Meat subcategory  dashboard]([YOUR-LINK](https://public.tableau.com/app/profile/veronica.low/viz/AustralianImportandExportTrade/Subcategorydashboard)) · [Storyboard]([YOUR-LINK](https://public.tableau.com/app/profile/veronica.low/viz/AustraliasFoodandLiveAnimalsandMeatTrendsStoryboard/Storyboard)) 
+### Tableau Public Interactive Version Links:
+[Meat subcategory  dashboard](https://public.tableau.com/app/profile/veronica.low/viz/AustralianImportandExportTrade/Subcategorydashboard) · [Storyboard](https://public.tableau.com/app/profile/veronica.low/viz/AustraliasFoodandLiveAnimalsandMeatTrendsStoryboard/Storyboard) 
 
 **Tools:** Excel (to calculate analytical and statistical patterns), Tableau (dashboards, storyboards, forecasting), Microsoft Copilot (forecast comparison)
 
