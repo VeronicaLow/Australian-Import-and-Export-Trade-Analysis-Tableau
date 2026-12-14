@@ -10,6 +10,9 @@ animals and the Meat subcategory, finishing with a 2030 forecast and target. See
 
 **Tools:** Excel (to calculate analytical and statistical patterns), Tableau (dashboards, storyboards, forecasting), Microsoft Copilot (forecast comparison)
 
+## Lets connect:
+[Go to my LinkedIn](https://www.linkedin.com/in/veronica-low-4a4b931bb/)
+
 ## About this project
 This project starts from an overview of Australian import and export trade data, narrowing down to one product. I built
 year-on-year change and percentage-share tables in Excel, loaded them into Tableau, and used them
