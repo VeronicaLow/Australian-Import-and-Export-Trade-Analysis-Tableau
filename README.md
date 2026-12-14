@@ -67,6 +67,7 @@ year-to-year movements often reflect prices more than volumes.
 
 ### 2. Food and live animals: subcategories
 <img width="1440" height="883" alt="image" src="https://github.com/user-attachments/assets/f1b1b115-6737-4aee-9c75-1589e88aa1bb" />
+
 **Finding:** Export growth came from meat and cereals. Import growth (A$14B to A$24.5B) was spread
 across many subcategories.
 
@@ -74,6 +75,7 @@ across many subcategories.
 
 ### 3. What drove growth depends on the time window
 <img width="1917" height="1155" alt="image" src="https://github.com/user-attachments/assets/6489664c-626a-486f-86f5-a44267e6b020" />
+
 **Finding:** Over 2016-2025 meat contributed the most. Over 2020-2022 cereals contributed about 81%
 of the rise in food exports, then fell back.
 
@@ -82,6 +84,7 @@ temporary surge is not mistaken for a long-term trend.
 
 ### 4. Meat dashboard
 <img width="1442" height="1155" alt="image" src="https://github.com/user-attachments/assets/5516d92c-dc68-4bc2-bbc4-13f30dd01119" />
+
 **Finding:** Meat exports fell only in 2020 (-10.7%), and grew 19.8% in 2024 and 27.7% in 2025.
 Meat lost its top rank to cereals in 2022-23 even while its own exports rose.
 
